@@ -17,11 +17,11 @@ Un dossier patient unique, retrouvé en scannant une carte à QR code. MVP en co
 
 ## Autres projets
 
-| Projet | En bref |
-| :-- | :-- |
-| [EcoShop](https://github.com/Cedric5653/EcoShop) | Boutique en ligne de produits écologiques, pensée pour la rapidité, le SEO et l'accessibilité |
-| [Annuaire_Apk](https://github.com/Cedric5653/Annuaire_Apk) | Carnet d'adresses mobile |
-| [My_folio](https://github.com/Cedric5653/My_folio) | Mon portfolio : parcours et réalisations |
+| Projet | En bref | Technologies |
+| :-- | :-- | :-- |
+| [EcoShop](https://github.com/Cedric5653/EcoShop) | Boutique en ligne de produits écologiques, en démarrage | Angular, TypeScript |
+| [Annuaire_Apk](https://github.com/Cedric5653/Annuaire_Apk) | Carnet d'adresses mobile | Flutter |
+| [My_folio](https://github.com/Cedric5653/My_folio) | Mon portfolio : parcours et réalisations | Angular, Bootstrap, Firebase |
 
 ## Technologies
 
@@ -31,7 +31,7 @@ Un dossier patient unique, retrouvé en scannant une carte à QR code. MVP en co
 
 **Frontend**
 
-<img src="assets/typescript.svg" width="92" alt="TypeScript"> <img src="assets/javascript.svg" width="92" alt="JavaScript"> <img src="assets/vuedotjs.svg" width="92" alt="Vue"> <img src="assets/react.svg" width="92" alt="React"> <img src="assets/html5.svg" width="92" alt="HTML">
+<img src="assets/typescript.svg" width="92" alt="TypeScript"> <img src="assets/javascript.svg" width="92" alt="JavaScript"> <img src="assets/angular.svg" width="92" alt="Angular"> <img src="assets/vuedotjs.svg" width="92" alt="Vue"> <img src="assets/react.svg" width="92" alt="React"> <img src="assets/html5.svg" width="92" alt="HTML">
 
 <br>
 
